@@ -1,0 +1,34 @@
+PITCHLENS AI   /   0.3.0   /   Open-source preview
+
+Install in Chrome on desktop
+1. Extract the entire ZIP into a permanent folder.
+2. Open chrome://extensions and enable Developer mode.
+3. Choose Load unpacked. Select the folder containing manifest.json.
+4. Open the Extensions menu, pin PitchLens AI and click Open workspace.
+5. Choose your role and enter your name and services. No account or key is needed for the local workflow.
+
+Daily shortlist
+Open Morning shortlist and choose your keywords, sources, time and limit. Select Run daily then Save & run. Use Pause schedule to stop. This replaces the previous brief. Dismiss applies only to this run. A closed browser catches up at startup. For manual CRM records, save a draft to remove them from future scans. Live listings remain sourced from Himalayas. Use the original application method.
+
+Optional local AI
+Install Ollama separately and run a local model on 127.0.0.1:11434. Disable its cloud features. If needed set OLLAMA_ORIGINS to the exact chrome-extension origin displayed under Optional local AI and restart Ollama. Enter your installed model name. Do not use a wildcard or a remote model. Blank model uses templates. Outputs require review. A slow or unavailable model falls back to local rules.
+
+Try your first lead
+1. Add a work sample under Portfolio. Include relevant tags.
+2. Search Hot leads, or add a prospect manually. Check the original listing before applying. If a source is unavailable, Pipeline → Import offers a CSV template.
+3. Open Fit, write one specific observation and rate only factors you know. Under Pitch, choose a sample, create a draft, edit and save.
+4. Open Campaigns for reviewed Gmail drafts. Record manual contact under Timeline and set a reminder. Desktop notifications are optional under Settings.
+
+Worldwide discovery
+Use topic and location keywords for creators or agencies. Inspect the linked website to verify relevance. Use the toolbar on a permitted public business page or paste the contact section and source URL into Contact finder. Only supported business inboxes are suggested. If you set a local model, you can compare multiple inboxes. Check the actual recipient before saving.
+
+Campaigns
+Choose up to ten eligible leads with source URLs and email addresses. Check each name, edit the pitch, enter your business address and record permission individually. Open Gmail draft transfers one message at a time. Send from Gmail and log it manually. For direct batch sending, build the source with GMAIL_CLIENT_ID following docs/RELEASE.md. Mark opt-outs Do not contact immediately.
+
+YouTube
+Open a channel, video or Short, click the extension and choose Analyse YouTube link. The panel recognises the link. You can review the original and save your own observations without API credentials. Live public statistics require a developer connector, described in the separate source package.
+
+Storage
+Keep the extracted folder in place. Before moving, upgrading or removing the extension, back up each profile under Settings. Backups include user records and omit provider listings. The separate HTML app uses a different database. Use Restore copy to transfer a backup.
+
+No hosted accounts, automatic sending or paid AI services are enabled. Only use business contacts and work samples you are authorised to use. See PRIVACY.txt for handling details.

@@ -1,0 +1,1 @@
+{"env":{"es2022":true,"browser":true},"globals":{"chrome":"readonly"},"extends":"eslint:recommended","parserOptions":{"ecmaFeatures":{"jsx":true},"sourceType":"module","ecmaVersion":2022},"rules":{"no-unused-vars":["error",{"varsIgnorePattern":"^[A-Z_]","args":"none","ignoreRestSiblings":true}],"no-empty":["error",{"allowEmptyCatch":true}]}}

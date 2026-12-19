@@ -1,0 +1,26 @@
+PitchLens AI • Privacy notice for the local alpha • 19 December 2026
+Open-source preview by Abhimanyu. Use the project issue tracker for general questions only. Never post personal records.
+
+Purpose
+PitchLens helps you research freelance opportunities, organise applications and schedule follow-ups. The build has no account server, advertising, telemetry, third-party analytics, remote scripts or automatic messaging.
+
+Local data and retention
+• Chrome stores profiles, business records, notes, drafts, work sample links, contact events, reminder times, preferences and imported records in extension-local storage. Chrome session storage holds a selected YouTube tab reference and link. The tool does not copy history, passwords or cookies.
+• The standalone file uses IndexedDB in the browser that opens it. Browser profile, file path and storage settings can affect access. The two products do not automatically share data.
+• Profiles organise work on one device. They have no independent passwords or access controls. Use a separate browser or OS account on a shared device.
+• User records stay until you delete the lead or profile, clear browser storage or remove the extension. A separate export is unaffected. Removing a do-not-contact entry removes its suppression rule. Preserve opt-outs before changing data.
+• Feed responses are cached in memory for reuse for up to an hour. Saved hiring details are removed on expiry checks when the application or worker runs. The expired placeholder can retain your private notes, value and event history. Provider data is excluded from exports. Source dates are update dates unless explicitly stated otherwise.
+• Export your own records through Pipeline or Settings. Backups and CSV files are unencrypted. Store them securely. Delete them independently when no longer needed.
+
+Morning shortlist
+Settings and latest results stay in each profile and are excluded from backups. Run daily authorises scheduled source requests until paused. The latest run replaces the previous results. Local AI is optional and sends role, skills, services and job or saved lead role, tags and a short excerpt or evidence to the local Ollama service. Do not include sensitive information in these fields. Use a local-only installation. No email is sent.
+
+Worldwide discovery
+Search terms and location keywords go to English Wikipedia and page titles to Wikidata. Search links share their queries with the destination. The toolbar reads the selected page on request and temporarily stores contact candidates and page metadata in extension session storage. Pasted text is processed locally. AI comparison sends inbox role prefixes, your role and service to local Ollama. No domain is needed for comparison.
+
+Optional requests
+• Hot leads sends search terms, location, work type and page number directly to Himalayas over HTTPS on request. Network providers receive connection information such as your IP address. Open the original page for application instructions. See https://himalayas.app/terms and https://himalayas.app/privacy
+• Creator research uses the selected tab only when invoked. Opening an external link navigates to that website. A developer who enables scans sends only the selected YouTube identifier or query and sample size through the private connector to YouTube API Services. Responses are displayed transiently and do not populate the score, CRM or templates automatically. No owner-only data or OAuth tokens are used. The URL you choose to save is a manual record.
+• YouTube features are subject to https://www.youtube.com/t/terms and https://policies.google.com/privacy . Removing a record here does not remove anything from YouTube.
+• Reminders are scheduled locally. Optional desktop notifications show a count without client names. You can turn them off in Settings. You can revoke optional site permissions or remove the extension through Chrome.
+• Campaigns open a Gmail compose URL containing the selected recipient and draft. These may appear in browser history. In an optional OAuth build, Chrome identity grants Gmail send access. Confirming a batch transmits each approved message to Google. The app keeps local dispatch status and permission notes in the profile. Deleting the profile does not erase Gmail copies. Revoke account access in Google settings. Copying places text on your device clipboard. The user controls contact selection, lawful use, corrections and deletion. Respect platform rules, local law and objections. Use only authorised samples and professional contact details.

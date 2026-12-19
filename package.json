@@ -1,0 +1,14 @@
+{
+ "type":"module","name":"pitchlens","version":"0.3.0","private":true,
+ "engines":{"node":">=24"},
+ "scripts":{
+   "build":"node scripts/build.cjs",
+   "typecheck":"tsc --noEmit",
+   "lint":"eslint --no-eslintrc -c .eslintrc.json src/*.jsx src/*.js",
+   "test":"node --test tests/*.test.mjs",
+   "e2e":"node tests/browser.cjs && node tests/toolbar.cjs",
+   "youtube":"node --env-file=.env api/youtube.mjs"
+ },
+ "dependencies":{"react":"18.3.1","react-dom":"18.3.1"},
+ "devDependencies":{"typescript":"5.8.3","esbuild":"0.28.1","eslint":"8.57.1","playwright":"1.62.1"}
+}

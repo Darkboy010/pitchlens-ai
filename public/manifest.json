@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "PitchLens AI",
+  "description": "Find freelance opportunities, review a YouTube link, draft applications and follow up from one private workspace.",
+  "version": "0.3.0",
+  "minimum_chrome_version": "120",
+  "action": {"default_popup": "popup.html","default_title": "Open PitchLens"},
+  "icons":{"16":"16.png","48":"48.png","128":"128.png"},
+  "side_panel": {"default_path":"panel.html"},
+  "background":{"service_worker":"worker.js"},
+  "permissions":["storage","scripting","activeTab","sidePanel","alarms"],
+  "optional_permissions":["notifications"],
+  "optional_host_permissions":["https://en.wikipedia.org/*","https://www.wikidata.org/*","https://himalayas.app/*","http://127.0.0.1/*"],
+  "content_security_policy":{"extension_pages":"script-src 'self'; object-src 'none'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://en.wikipedia.org https://www.wikidata.org https://gmail.googleapis.com https://himalayas.app http://127.0.0.1:4179 http://127.0.0.1:11434; img-src 'self' data:; base-uri 'none'"}
+}
